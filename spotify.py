@@ -5,8 +5,8 @@ import matplotlib.pyplot as plt
 import re
 
 sp = spotipy.Spotify(auth_manager=SpotifyClientCredentials
-    (client_id='a23ef3893101454080c8f2fe5ba04ac7',
-     client_secret='a9f2506448e84965bf3791d8cb0231ee'
+    (client_id='xxx',
+     client_secret='xxx'
 ))
 
 track_url = "https://open.spotify.com/track/003vvx7Niy0yvhvHt4a68B"

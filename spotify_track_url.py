@@ -5,8 +5,8 @@ import mysql.connector
 
 # Set up Spotify API credentials
 sp = spotipy.Spotify(auth_manager=SpotifyClientCredentials(
-    client_id='a23ef3893101454080c8f2fe5ba04ac7',  # Replace with your Client ID
-    client_secret='a9f2506448e84965bf3791d8cb0231ee'  # Replace with your Client Secret
+    client_id='xxx',  # Replace with your Client ID
+    client_secret='xxx'  # Replace with your Client Secret
 ))
 
 # MySQL Database Connection
